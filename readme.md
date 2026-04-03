@@ -23,30 +23,39 @@ Follow these steps to get the project running locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/harshraj152003/weather-app-django.git](https://github.com/your-username/skycast-pro.git)
-cd skycast-pro
+git clone [https://github.com/harshraj152003/weather-app-django.git](https://github.com/harshraj152003/weather-app-django.git)
+```
 
 ### 2. Create Virtual Environment (using uv)
 I used uv for faster dependency management. If you don't have it, install it via curl -LsSf https://astral.sh/uv/install.sh | sh.
 
 # Create the environment
+```bash
 uv venv
+```
 
 # Activate it (macOS/Linux)
+```bash
 source .venv/bin/activate
+```
+
 
 # Activate it (Windows)
+```bash
 .venv\Scripts\activate
-
+```
 
 ### 3. Install Dependencies
+```bash
 uv pip install django requests python-dotenv
-
+```
 
 ### 4. Setup API Key
 Create a .env file in the root directory and add your OpenWeather API Key:
 WEATHER_API_KEY=your_api_key_here
 
 ### 5. Run the Server
+```bash
 python manage.py runserver
+```
 Visit http://127.0.0.1:8000 in your browser.
