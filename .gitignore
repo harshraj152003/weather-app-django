@@ -1,0 +1,12 @@
+# Ignore the virtual environment folder
+.venv/
+
+# Ignore the secret API key file
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore the local database
+db.sqlite3
